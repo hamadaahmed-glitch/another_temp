@@ -133,7 +133,10 @@ int	main(int argc, char **argv)
 
 
 
+
 /*
     compute_discorder():
+    introduction: what this function do : 
+
         
 */
