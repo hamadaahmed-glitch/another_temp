@@ -109,13 +109,7 @@ int	main(int argc, char **argv)
                     give current->next to current.
             return true
         we return false (0);
-
-                        
-    
 */
-
-
-
 
 /*
     stack_clear():
@@ -131,12 +125,19 @@ int	main(int argc, char **argv)
         give null to *stack
 */
 
-
-
-
 /*
     compute_discorder():
-    introduction: what this function do : 
+    introduction: what this function do : this function calculates how discordered a linked list is 
+        0.0 = perfectly sorted.
+        1.0 = completely reversed (for distinct values).
+        0.0~1.0 = partially disordered.
+    leets explain the code structure: 
+        declare two nodes i and j;by pointers we use it in own double while loop
+        declare tow double (mistakes, total_pairs) we use mistakes to count how many fails we have or the total of pairs.
+
+        check if pointer itself is valid (a) or the next node is valid (a->next)
+            if is not valid we stop the function and return zero by double. 
+        
 
         
 */
