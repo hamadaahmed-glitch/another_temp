@@ -67,15 +67,73 @@ int	main(int argc, char **argv)
                                                 own two structs
     we declare one only variable that use in own while to send string by string to another function
     creat a while that stop if it in the last argument. 
-        the same with parse_args we do here we create a if condition but here we don't want the argc just we send the other informations 
+        the same with parse_args we do here, we create a if condition but here we don't want the argc just we send the other informations 
             what this function do : 
                 this function accept three argument one is the string we want to process 
                                                     second the strategy struct by a double pointer 
                                                     third the bench struct.
-                    send the sting it accept to ft_split and store it i a temp pointer
+                    send string that can ft_split accept and store it in a temperary pointer
                     check if the address is null or the first character is null-terminator
                         if that true check if the temp address in NULL because if it is that, that's mean the allocation fails we should free all and stop the program with zero output.
-            if the function fails it return zero we stop that fucking program in the same time.
+                        return zero we stop that fucking program in the same time.
+                    create a while loop that stop in null-terminator.
+                        create a if condition that call process_token() and work if it return 0;
+                            if own codition work we freing temp.
+                            stop and return zero.
+                    freing temp.
+                    return true.
+    creat a if condition and call has_duplicates() and give it a pointer i with own two structs
+        what this function do |has_duplicates()|: 
+                this funtion recieve a pointer of struct t_node type.
+            first declare two structs of t_node (current, runner)
+            create a while that turn in owr struct we receive
+                give the pointer of the next struct in own stuct to the second variable we declare
+                create new while that turn in the second variable we already store.
+                    if condition and look to the value of own two struct if it have the same value 
+                        we stop own function and return true (1)
+                    we go to the next node. 
+            return (false); 
+            call assign_indices() that receive t_node type and named it stack by pointer like (t_node *stack)
+                declare two t_node type by pointer value (current, runner)
+                declare one integer named idx;
+                
+                give the address of stack that our function receive to current
+                create a while loop that turn in current while it is valid value
+                    give idx zero;
+                    give also runner a address of stack.
+                    create a while loop that work if runner valid
+                        if condition run if runner-> value less than current->value
+                            if that true encryment idx;
+                        turn runner->next to runner.
+                    give idx to current->index = idx;
+                    give current->next to current.
+            return true
+        we return false (0);
+
+                        
     
-    
+*/
+
+
+
+
+/*
+    stack_clear():
+
+    this function receive a double pointer of t_node type, and in main we send address of the headstack_a
+        declare a t_node pointer (tmp)
+        check if the head or the first address is null
+            return nothing to stop own function.
+        create a while loop that stop if value of address stack is null.
+            use swap methoud with store the next in tmp
+            and free the node.
+            and return tmp to *stack.
+        give null to *stack
+*/
+
+
+
+/*
+    compute_discorder():
+        
 */
