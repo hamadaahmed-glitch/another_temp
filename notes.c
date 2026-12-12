@@ -137,7 +137,41 @@ int	main(int argc, char **argv)
 
         check if pointer itself is valid (a) or the next node is valid (a->next)
             if is not valid we stop the function and return zero by double. 
-        
+        clear own two double variables to a null value with double type.
+        give i a address of a to use it in our while loop
+        create a while loop that work only if i valid 
+            give the next node in i to j
+            create another while loop that work if j valide
+                add one to total_pairs bcs if the process here that's mean we have another node
+                compare between the value of i with j if j less that i that's mean is a mistake
+                    add one to mistakes.
+                increment j to next
+            increment i t next.
+        make sure if total_pairs is not zero bcs if it is zero that's mean own loops don't work and we must return zero.
+        return mistakes / total_pairs
+*/
 
-        
+
+
+int	is_sorted(t_node *a)
+{
+	if (!a)
+		return (1);
+	while (a->next)
+	{
+		if (a->value > a->next->value)
+			return (0);
+		a = a->next;
+	}
+	return (1);
+}
+
+/*
+    is_sorted(): 
+         what is the role of this function : 
+            checks whether stack A is already sorted in ascending order.
+                ~ Return true if Stack is sorted.
+                ~ Return false if Stack is not sorted.
+            Purpose in Push_swap: Avoid unnecessary sorting operations if the stack is laredy sorted.
+            
 */
